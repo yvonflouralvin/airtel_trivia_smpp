@@ -1,0 +1,27 @@
+{
+  "name": "airtel_smpp",
+  "version": "1.0.0",
+  "description": "Airtel SMS Connectivity",
+  "main": "app.js",
+  "scripts": {
+    "dev": "nodemon main -L",
+    "start": "NODE_ENV=production node app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Bhupesh Khandelwal",
+  "license": "ISC",
+  "dependencies": {
+    "@bull-board/express": "^4.6.4",
+    "axios": "^1.7.9",
+    "body-parser": "^1.20.0",
+    "bull": "^4.10.1",
+    "dotenv": "^16.0.1",
+    "express": "^4.18.1",
+    "iconv-lite": "^0.6.3",
+    "nodemon": "^2.0.18",
+    "smpp": "^0.6.0-rc.4",
+    "underscore": "^1.13.4",
+    "winston": "^3.0.0",
+    "winston-aws-cloudwatch": "^3.0.0"
+  }
+}
